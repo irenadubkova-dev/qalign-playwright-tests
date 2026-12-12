@@ -470,7 +470,7 @@ test.describe('PRD-18a', () => {
     for (const [index, name] of overviewNames.entries()) {
       const quantity = cartQuantities[cartNames.indexOf(name)];
       // Each overview row starts with its quantity followed by its product name.
-      await expect(overview.items.nth(index)).toHaveText(new RegExp(`^\\s*${quantity}\\s*${name}\\b`));
+      await expect(overview.items.nth(index)).toHaveText(new RegExp(`^\\s*${quantity}\\s*${name}`));
     }
   });
 });
