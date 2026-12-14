@@ -4,6 +4,8 @@
 
 The tests in this repo are written by **QAlign**, an AI-assisted QA pipeline I built as the final project of an AI implementer course. QAlign takes a PRD and a functional spec, and goes all the way to runnable Playwright + TypeScript tests. A QA engineer approves every step before the next one starts (human in the loop).
 
+**Live app:** [qalign-hebrew-rightflow-shell.lovable.app](https://qalign-hebrew-rightflow-shell.lovable.app) (Hebrew UI, sign-in required)
+
 ## The pipeline
 
 ```mermaid
@@ -59,4 +61,4 @@ npx playwright show-report
 ## Next steps
 
 - Send the Playwright results back to the QAlign STR dashboard automatically
-- Generate Page Objects for new sites, so QAlign is not limited to Sauce Demo
+- Generate Page Objects for new sites, so QAlign is not limited to Sauce Demoס
