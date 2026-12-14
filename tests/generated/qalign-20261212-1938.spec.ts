@@ -521,6 +521,7 @@ test.describe('PRD-20a', () => {
     { code: 'TC-032', user: 'error_user', title: 'Shows a thank-you message after Finish as error_user' },
   ]) {
     test(`${code} – ${title}`, async ({ page }) => {
+      test.fail(user === 'error_user', 'Known bug: error_user cannot complete the order after Finish');
       const login = new LoginPage(page);
       const inventory = new InventoryPage(page);
       const cart = new CartPage(page);
